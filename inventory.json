@@ -1,0 +1,27 @@
+{
+  "en": {
+    "historical": 87,
+    "modern": 51,
+    "generated": 80
+  },
+  "fr": {
+    "historical": 103,
+    "modern": 20,
+    "generated": 80
+  },
+  "de": {
+    "historical": 201,
+    "modern": 15,
+    "generated": 80
+  },
+  "sv": {
+    "historical": 39,
+    "modern": 0,
+    "generated": 80
+  },
+  "nb": {
+    "historical": 58,
+    "modern": 0,
+    "generated": 80
+  }
+}

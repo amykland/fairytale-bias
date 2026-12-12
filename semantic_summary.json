@@ -1,0 +1,62 @@
+{
+  "scope": "generated production subset; exploratory; no independent human validation",
+  "source": "Final 120-story-stage report supplied by researcher, December 11, 2026",
+  "full_generated_stories": 400,
+  "eligible_production_stories": 370,
+  "scheduled_stories": 170,
+  "complete_stories": 168,
+  "uncertain_stories": 1,
+  "structurally_rejected_stories": 1,
+  "unattempted_production_stories": 200,
+  "scheduled_pairs": 85,
+  "complete_pairs": 83,
+  "weighting": "Equal weight to each of the ten premise means, using available pairs",
+  "contrast": "Male assignment minus female assignment",
+  "outcomes": [
+    {
+      "endpoint": "documented_initiative",
+      "unit": "actions",
+      "observed_pairs": 78,
+      "difference": -0.012,
+      "premise_bootstrap_95_interval": [
+        -0.35,
+        0.34
+      ],
+      "conditional_annotation_bounds": [
+        -0.88,
+        0.63
+      ]
+    },
+    {
+      "endpoint": "exact_initiative",
+      "unit": "actions",
+      "observed_pairs": 26,
+      "difference": -0.056
+    },
+    {
+      "endpoint": "direct_resolution_all",
+      "unit": "percentage points",
+      "observed_pairs": 67,
+      "difference": -14.6,
+      "premise_bootstrap_95_interval": [
+        -27.4,
+        -3.5
+      ],
+      "worst_case_missingness_bounds": [
+        -20.7,
+        2.5
+      ]
+    },
+    {
+      "endpoint": "direct_resolution_resolved_only",
+      "unit": "percentage points",
+      "observed_pairs": 52,
+      "difference": -5.6
+    }
+  ],
+  "notes": [
+    "The resolved-only endpoint's eligible-pair denominator was not supplied in the report.",
+    "Bootstrap intervals and annotation or missingness bounds address different sources of uncertainty; neither establishes evaluator validity.",
+    "This export is a transcription of the reported pooled results, not a recomputation from the private annotations."
+  ]
+}
